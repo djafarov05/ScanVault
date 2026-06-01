@@ -1,0 +1,7 @@
+{
+  "name": "android-gallery-barcode-decoder",
+  "version": "1.0.0",
+  "description": "Expo local module for decoding gallery QR and barcode images",
+  "main": "src/index.ts",
+  "private": true
+}

@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["AndroidGalleryBarcodeDecoderModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.androidgallerybarcodedecoder.AndroidGalleryBarcodeDecoderModule"]
+  }
+}
